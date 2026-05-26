@@ -131,7 +131,7 @@ class FDSNSeismogramIterator(SeismogramIterator):
     def __init__(self,
                  quake_itr,
                  station_itr,
-                 dc_name="IRIS",
+                 dc_name="EARTHSCOPE",
                  start_phases="origin", start_offset = 0,
                  end_phases="origin", end_offset=300,
                  debug=False, timeout=30):
