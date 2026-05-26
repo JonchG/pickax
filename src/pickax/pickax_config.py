@@ -31,6 +31,7 @@ DEFAULT_KEYMAP = {
     '^': "LIST_STATIONS",
     'q': "GO_QUIT",
     'h': "HELP",
+    '?': "HELP",
 }
 
 TRACE_AMP = "TRACE_AMP"

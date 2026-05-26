@@ -10,7 +10,7 @@ authors = [
 ]
 description = "Seismic phase picker."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: GNU Lesser General Public License v2 or later (LGPLv2+)",
@@ -20,7 +20,7 @@ classifiers = [
 ]
 dependencies = [
     "obspy>=1.5",
-    "ipython>=9",
+    "ipython",
     "simplemseed",
     "requests"
 ]
